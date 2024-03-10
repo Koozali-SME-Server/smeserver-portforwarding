@@ -1,6 +1,6 @@
-# Makefile for source rpm: e-smith-portforwarding
+# Makefile for source rpm: smeserver-portforwarding
 # $Id: Makefile,v 1.1 2016/02/05 22:00:01 stephdl Exp $
-NAME := e-smith-portforwarding
+NAME := smeserver-portforwarding
 SPECFILE = $(firstword $(wildcard *.spec))
 
 define find-makefile-common

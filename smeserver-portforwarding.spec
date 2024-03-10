@@ -1,10 +1,10 @@
 # $Id: e-smith-portforwarding.spec,v 1.3 2021/01/06 20:31:11 jpp Exp $
 
 Summary: portforwarding panel for SME Server
-%define name e-smith-portforwarding
+%define name smeserver-portforwarding
 Name: %{name}
 %define version 2.6.0
-%define release 4
+%define release 5
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -21,10 +21,14 @@ BuildRequires: e-smith-devtools >= 1.13.1-03
 Obsoletes: e-smith-ipportfw dmc-mitel-portforwarding
 AutoReqProv: no
 
+Provides: e-smith-portforwarding
 %description
 Adds a Port Forwarding panel to the SME server-manager.
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-5.sme
+- Rename to smeserver-portforwarding [SME: 12359]
+
 * Wed Jul 12 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-4.sme
 - Roll up patches and move to git repo [SME: 12338]
 
