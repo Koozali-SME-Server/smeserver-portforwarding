@@ -4,7 +4,7 @@ Summary: portforwarding panel for SME Server
 %define name smeserver-portforwarding
 Name: %{name}
 %define version 11.0.0
-%define release 1
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -13,11 +13,11 @@ Source: %{name}-%{version}.tar.xz
 
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
-Requires: e-smith-base
-Requires: e-smith-packetfilter >= 1.13.0-13
-Requires: e-smith-lib >= 1.15.1-19
-Requires: e-smith-formmagick >= 1.4.0-12
-BuildRequires: e-smith-devtools >= 1.13.1-03
+Requires: smeserver-base
+Requires: smeserver-packetfilter >= 1.13.0-13
+Requires: smeserver-lib >= 1.15.1-19
+Requires: smeserver-formmagick >= 1.4.0-12
+BuildRequires: smeserver-devtools >= 1.13.1-03
 Obsoletes: e-smith-ipportfw dmc-mitel-portforwarding
 AutoReqProv: no
 
@@ -26,6 +26,9 @@ Provides: e-smith-portforwarding
 Adds a Port Forwarding panel to the SME server-manager.
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
+- Change Requires: e-smith- to Requires:smeserver-
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 
