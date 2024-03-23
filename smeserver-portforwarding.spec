@@ -3,8 +3,8 @@
 Summary: portforwarding panel for SME Server
 %define name smeserver-portforwarding
 Name: %{name}
-%define version 2.6.0
-%define release 5
+%define version 11.0.0
+%define release 1
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -26,6 +26,9 @@ Provides: e-smith-portforwarding
 Adds a Port Forwarding panel to the SME server-manager.
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
+- Update Release and Version to base version and 1st release for SME11 [SME: 12518]
+
 * Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-5.sme
 - Rename to smeserver-portforwarding [SME: 12359]
 
