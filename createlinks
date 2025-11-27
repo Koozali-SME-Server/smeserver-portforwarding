@@ -5,12 +5,6 @@
 
 use esmith::Build::CreateLinks  qw(:all);
 
-#--------------------------------------------------
-# functions for user panel
-#--------------------------------------------------
-my $panel = "manager";
-panel_link("portforwarding", $panel);
-
 my $event = "portforwarding-update";
 templates2events("/etc/rc.d/init.d/masq", $event);
 safe_symlink("adjust", "root/etc/e-smith/events/$event/services2adjust/masq");
